@@ -17,6 +17,6 @@ The Open Technology Movement advocates for broad access to technology and the fr
 
 [Local Studio](https://github.com/LocalStudioDownload) puts local control into practice with browser software that reads files on the device. Its [database guides](https://localstudiodownload.github.io/) show how to open supported formats and work with them offline.
 
-[Local Database Studio Repository](https://github.com/LocalStudioDownload/local-database-studio-app) · [Database Visualizer Repository](https://github.com/LocalStudioDownload/database-visualizer-app)
+[Local Database Studio Repository](https://github.com/LocalStudioDownload/local-database-studio-app) · [Database Visualizer Repository](https://github.com/LocalStudioDownload/database-visualizer-app) · [JSON Visualizer Repository](https://github.com/LocalStudioDownload/json-visualizer-app)
 
 [Open Technology Movement Website](https://opentechnologymovement.org/)
